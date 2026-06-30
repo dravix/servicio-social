@@ -1,6 +1,13 @@
-# Poyecto Groupware para Servicio Social y Practica Profesional
+# Proyecto Groupware para Servicio Social y Practica Profesional
 
-Este procyeto esta disenado para ayudar a los participantes en el proceso de servicio social y practica profesional para agilizar el registro y la comunicacion entre el prestador de servicios y el asesor.
+Este proyecto esta disenado para ayudar a los participantes en el proceso de servicio social y practica profesional para agilizar el registro y la comunicacion entre el prestador de servicios y el asesor.
+
+
+# Tech Stack
+
+## Bases de datos
+Para la base de datos usamos PostgreSQL atravez de la version restful de Supabase
+
 
 ## Sobre el proyecto
 
